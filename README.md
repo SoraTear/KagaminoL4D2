@@ -109,6 +109,7 @@ cl_interp 0
 看不到喷漆：游戏内选项→多人联机→禁用喷图改为“否”，自定义服务器内容改为“无声音”  
 想自己做喷漆[看这里](https://www.bilibili.com/video/BV1Ld4y1E7J4)  
 启用控制台：游戏内选项→键盘/鼠标→允许使用开发者控制台改为“已启用”  
+[卡顿、闪退点我](./optimizing.md)  
 对插件有建议?欢迎提出Pull Request!
 ## 维护
 启动服务器：`./l4d2StartServer.sh`  
