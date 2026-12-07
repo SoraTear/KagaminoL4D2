@@ -89,6 +89,11 @@ SourceScramble：允许插件补丁游戏引擎
 |Surrounded by the Dead 2|-|1|285195683|[Part1](https://steamcommunity.com/sharedfiles/filedetails/?id=285195683)|
 |Source of Infection|5|1|1740044013|[Part1](https://steamcommunity.com/sharedfiles/filedetails/?id=1740044013)|
 |旅行日|-|1|1409426103|[Part1](https://steamcommunity.com/sharedfiles/filedetails/?id=1409426103)|
+|Urban Flight|-|1|121086524|[Part1](https://steamcommunity.com/sharedfiles/filedetails/?id=121086524)|
+|狂潮珠江|1.0|1|3756711360|[Part1](https://steamcommunity.com/sharedfiles/filedetails/?id=3756711360)|
+|Cold Front|-|3|3135451698<br>3135458590<br>3135460406|[Part1](https://steamcommunity.com/sharedfiles/filedetails/?id=3135451698)<br>[Part2](https://steamcommunity.com/sharedfiles/filedetails/?id=3135458590)<br>[Part3](https://steamcommunity.com/sharedfiles/filedetails/?id=3135460406)|
+|不可能完成的任务|1.4|1(服务器)<br>3(客户端)|3303352195<br>3303371091<br>3303376499|[Part1](https://steamcommunity.com/sharedfiles/filedetails/?id=3303352195)<br>[Part2](https://steamcommunity.com/sharedfiles/filedetails/?id=3303371091)<br>[Part3](https://steamcommunity.com/sharedfiles/filedetails/?id=3303376499)|
+|广西-南宁|1.16.1|1|3115675033|[Part1](https://steamcommunity.com/sharedfiles/filedetails/?id=3115675033)|
 ### 修复类
 [Use Priority Patch](https://forums.alliedmods.net/showpost.php?p=2718571&postcount=1)：解决遮挡交互目标的问题  
 以下插件来自[豆瓣酱插件整合包](http://l4d.vihh.net/forum.php?mod=viewthread&tid=75422)：  
